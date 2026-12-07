@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 class AdvancedBasics:
     def input(self, number):
         self.number = number  # Store the number so the methods can use it.
@@ -31,38 +30,4 @@ if number >= 0:
     print("Palindrome:", program.is_palindrome())
     print("Armstrong:", program.is_armstrong())
 else:
-=======
-class AdvancedBasics:
-    def input(self, number):
-        self.number = number  # Store the number so the methods can use it.
-
-    def fact(self):
-        result = 1
-        for i in range(1, self.number + 1):
-            result = result * i
-        return result
-
-    def is_palindrome(self):
-        text = str(self.number)  # Convert the number to text.
-        return text == text[::-1]  # [::-1] reverses the text; compare both versions.
-
-    def is_armstrong(self):
-        digits = str(self.number)  # Make the number's digits easy to loop through.
-        power = len(digits)  # len() counts how many digits there are.
-        total = 0
-
-        for digit in digits:
-            total = total + int(digit) ** power  # int() converts each digit back to a number.
-
-        return total == self.number
-
-
-number = int(input("Enter a non-negative integer: "))
-if number >= 0:
-    program = AdvancedBasics(number)
-    print("Factorial:", program.factorial())
-    print("Palindrome:", program.is_palindrome())
-    print("Armstrong:", program.is_armstrong())
-else:
->>>>>>> 48e9ae53108bf9068658bccd7b268a5b0ac38f32
     print("Please enter a non-negative integer.")
